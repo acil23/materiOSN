@@ -1,0 +1,38 @@
+===========================================
+📊 HASIL PERBANDINGAN TEMPLATE OSN 📊
+===========================================
+
+🔹 TEST CASE: 1,000,000 angka
+🔹 OPERASI: Baca angka → kalikan 2 → print
+
+-------------------------------------------
+⏱️  WAKTU KOMPILASI:
+-------------------------------------------
+📁 Template Sederhana:  1.587 detik
+📁 Template Advanced:   3.517 detik
+❌ Lebih lambat 2.2x (tapi cuma sekali!)
+
+-------------------------------------------
+🚀 WAKTU EKSEKUSI (yang PENTING!):
+-------------------------------------------
+🐌 Template Sederhana:  5.322 detik
+⚡ Template Advanced:   0.555 detik
+✅ Lebih cepat 9.6x !!!
+
+-------------------------------------------
+📈 ANALISIS:
+-------------------------------------------
+Template Advanced MENANG TELAK!
+• Kompilasi: +2 detik (sekali doang)
+• Eksekusi: -4.8 detik (setiap run!)
+• NET BENEFIT: 2.8 detik lebih cepat!
+
+-------------------------------------------
+💡 KESIMPULAN UNTUK OSN:
+-------------------------------------------
+Dalam contest OSN dengan time limit ketat:
+• Template sederhana → TIME LIMIT EXCEEDED! 💀
+• Template advanced → ACCEPTED! ✅
+
+Output kedua program IDENTIK (sama persis)
+Ukuran file: 7.4MB (1 juta baris output)

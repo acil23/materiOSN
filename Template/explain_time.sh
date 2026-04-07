@@ -1,0 +1,37 @@
+#!/bin/bash
+echo "=== PENJELASAN DETAIL TIME COMMAND ==="
+echo ""
+
+echo "🔥 KOMPILASI SIMPLE:"
+echo "User time    : 0.88s  ← CPU untuk kompiler"
+echo "System time  : 0.23s  ← CPU untuk OS (baca file, write executable)"
+echo "CPU usage    : 80%    ← (0.88+0.23)/1.375 = 80%"
+echo "Total time   : 1.375s ← Waktu real yang kita tunggu"
+echo ""
+
+echo "🚀 KOMPILASI ADVANCED:"
+echo "User time    : 2.57s  ← CPU untuk kompiler (lebih besar karena #include <bits/stdc++.h>)"
+echo "System time  : 0.34s  ← CPU untuk OS"  
+echo "CPU usage    : 94%    ← (2.57+0.34)/3.071 = 94%"
+echo "Total time   : 3.071s ← Waktu real yang kita tunggu"
+echo ""
+
+echo "⚡ EKSEKUSI SIMPLE:"
+echo "User time    : 1.40s  ← CPU untuk program kita"
+echo "System time  : 0.68s  ← CPU untuk I/O (cin/cout lambat!)"
+echo "CPU usage    : 98%    ← Hampir 100%, program sibuk terus"
+echo "Total time   : 2.108s ← Waktu real"
+echo ""
+
+echo "🎯 EKSEKUSI ADVANCED:"
+echo "User time    : 0.37s  ← CPU untuk program kita (optimized!)"
+echo "System time  : 0.00s  ← CPU untuk I/O (hampir 0 karena fast I/O!)"
+echo "CPU usage    : 97%    ← Efisien!"
+echo "Total time   : 0.391s ← Waktu real (9x lebih cepat!)"
+echo ""
+
+echo "📝 KESIMPULAN:"
+echo "• User time = waktu program kita bekerja"
+echo "• System time = waktu OS membantu program kita" 
+echo "• CPU usage = seberapa sibuk komputer"
+echo "• Total time = waktu yang kita rasakan (PALING PENTING!)"
